@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Já Passei: plataforma de estudo com IA · Amanda Santos Amaral</title>
+  <meta name="description" content="Produto completo, do método ao código: uma rotina de estudo que se organiza sozinha, mede domínio por assunto e corrige respostas escritas com o Claude.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Já Passei: plataforma de estudo com IA · Amanda Santos Amaral">
+  <meta property="og:description" content="Produto completo, do método ao código: uma rotina de estudo que se organiza sozinha, mede domínio por assunto e corrige respostas escritas com o Claude.">
+  <meta property="og:url" content="https://aamaralas-ux.github.io/portifolio-amandasantos/casos/ja-passei.html">
+  <meta property="og:image" content="https://aamaralas-ux.github.io/portifolio-amandasantos/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/img/favicon-preto-64.png" type="image/png" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="../assets/img/favicon-branco-64.png" type="image/png" media="(prefers-color-scheme: dark)">
+  <link rel="apple-touch-icon" href="../assets/img/favicon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js" defer></script>
+</head>
+<body>
+<a class="sr-only" href="#conteudo">Pular para o conteúdo</a>
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="../"><img src="../assets/img/simbolo-sa-preto-nav.png" alt="" width="26" height="40">AMANDA SANTOS AMARAL</a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="../#casos">Projetos</a><a href="../#sobre">Sobre</a><a href="#contato">Contato</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="wa-nav" href="https://wa.me/5561993767661?text=Ol%C3%A1%2C%20Amanda!%20Vi%20seu%20portf%C3%B3lio%20e" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp" title="Conversar no WhatsApp"><iconify-icon icon="simple-icons:whatsapp" width="20" aria-hidden="true"></iconify-icon></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-mobile" aria-label="Abrir menu"><iconify-icon icon="solar:hamburger-menu-linear" width="20" aria-hidden="true"></iconify-icon></button>
+    </div>
+  </div>
+  <nav class="menu-mobile" id="menu-mobile" aria-label="Menu">
+    <a href="../#casos">Projetos</a><a href="../#sobre">Sobre</a><a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main id="conteudo" class="page guide-lines">
+  <div class="caso-topo"><a class="voltar" href="../#casos"><iconify-icon icon="solar:arrow-left-linear" width="16" aria-hidden="true"></iconify-icon>Projetos</a></div>
+  <div class="caso-cab" data-anim="hero">
+    <span class="chip">Produto com IA · código aberto</span>
+    <h1>Já Passei: plataforma de estudo com IA</h1>
+    <p class="lead">Produto completo, do método ao código: uma rotina de estudo que se organiza sozinha, mede domínio por assunto e corrige respostas escritas com o Claude.</p>
+  </div>
+  <div class="caso-img" data-anim="hero"><figure><img src="../assets/img/ja-passei-1.webp" alt="Tela inicial do Já Passei com o tabuleiro de progresso e os indicadores de evolução"><figcaption>Tela inicial com dados de exemplo: progresso, atrasos e evolução.</figcaption></figure></div>
+  <div class="caso-corpo">
+    <div>
+      <h2>Problema</h2><p>Quem estuda para provas longas lida com muito conteúdo, pouco tempo e nenhuma visibilidade do que já domina. Cronogramas estáticos não dizem o que revisar hoje, não medem domínio e não dão retorno sobre respostas escritas.</p>
+      <h2>O que fiz</h2><ul><li><b>Método em produto:</b> repetição espaçada por grau de certeza, critérios de domínio 80/60/20, revisões em 1, 7, 14 e 30 dias, técnica de Feynman e Caderno de Erros.</li><li><b>IA aplicada:</b> correção de respostas dissertativas pelo Claude no formato da prova, e um assistente que lê o edital em PDF e monta o plano de cada pessoa.</li><li><b>Plataforma:</b> login, dados de cada pessoa isolados no Supabase com regras de acesso por linha, e administração de contas.</li><li><b>Qualidade:</b> 50 testes unitários e testes de todas as telas no computador e no celular.</li></ul>
+      <h2>Resultado</h2><ul><li>A tela inicial responde "o que faço hoje?" e mostra os atrasos sem remarcar nada sozinha.</li><li>Domínio medido por assunto, com projeção e alertas na aba Evolução.</li><li>Repositório-modelo reutilizável: outro objetivo de estudo exige só trocar a pasta de dados.</li></ul>
+    </div>
+    <aside class="ficha" aria-label="Ficha do caso">
+      <div><span class="tag">Papel</span><span class="num">produto e código</span></div><div><span class="tag">Testes</span><span class="num">50 unitários + telas</span></div><div><span class="tag">Stack</span><span class="num">JS · Python · Supabase</span></div>
+      <div><span class="tag">Ferramentas</span><div class="chips" style="margin-top:.5rem"><span class="chip">JavaScript</span><span class="chip">Python</span><span class="chip">Supabase</span><span class="chip">Claude API</span><span class="chip">Playwright</span><span class="chip">Vercel</span></div></div>
+      <a class="btn btn-dark" href="https://github.com/aamaralas-ux/ja-passei" target="_blank" rel="noopener"><iconify-icon icon="simple-icons:github" width="16" aria-hidden="true"></iconify-icon>Ver código</a>
+    </aside>
+  </div>
+  <div class="galeria"><figure data-anim><img src="../assets/img/ja-passei-2.webp" alt="Tela Hoje: semana e fila de revisões" loading="lazy"><figcaption class="muted" style="padding:.8rem 1.1rem;font-size:.8rem">Tela Hoje: semana e fila de revisões</figcaption></figure><figure data-anim><img src="../assets/img/ja-passei-3.webp" alt="Discursivas: prova modelo comentada" loading="lazy"><figcaption class="muted" style="padding:.8rem 1.1rem;font-size:.8rem">Discursivas: prova modelo comentada</figcaption></figure></div>
+  
+  <nav class="caso-nav" aria-label="Navegação entre casos">
+    <a href="../#casos">← Projetos</a>
+    <a href="carteira-gmpr.html">Próximo: Monitoramento de uma carteira de R$ 280 bilhões →</a>
+  </nav>
+</main>
+
+<footer class="footer" id="contato">
+  <div class="footer-inner">
+    <p class="tag" style="color:rgba(255,255,255,.6);margin-bottom:1.5rem">Contato</p>
+    <h2>Sua próxima carteira de projetos merece governança. Vamos conversar.</h2>
+    <div class="contatos">
+      <a class="btn btn-wa" href="https://wa.me/5561993767661?text=Ol%C3%A1%2C%20Amanda!%20Vi%20seu%20portf%C3%B3lio%20e" target="_blank" rel="noopener"><iconify-icon icon="simple-icons:whatsapp" width="18" aria-hidden="true"></iconify-icon>WhatsApp</a>
+      <a class="btn" href="mailto:a.amaralas@gmail.com"><iconify-icon icon="solar:letter-linear" width="18" aria-hidden="true"></iconify-icon>a.amaralas@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/amandasantos4180/" target="_blank" rel="noopener"><iconify-icon icon="simple-icons:linkedin" width="16" aria-hidden="true"></iconify-icon>LinkedIn</a>
+      <a class="btn" href="https://github.com/aamaralas-ux" target="_blank" rel="noopener"><iconify-icon icon="simple-icons:github" width="16" aria-hidden="true"></iconify-icon>GitHub</a>
+      <a class="btn" href="../assets/cv-amanda-amaral.pdf" download><iconify-icon icon="solar:download-minimalistic-linear" width="18" aria-hidden="true"></iconify-icon>Currículo (PDF)</a>
+    </div>
+    <p class="aviso">Análise independente feita a partir de dados públicos.</p>
+    <div class="base"><span>© 2026 Amanda Santos Amaral</span><span>Brasília, DF</span></div>
+  </div>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/ScrollTrigger.min.js" defer></script>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

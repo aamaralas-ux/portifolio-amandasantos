@@ -1,0 +1,7 @@
+docs/superpowers/
+referencia/
+materiais/
+.DS_Store
+__pycache__/
+*.pyc
+.claude/

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Diagrama: fontes de informação dispersas entram numa estrutura de monitoramento, que gera painéis, relatórios e alertas para a decisão">
+  <rect width="1200" height="900" fill="#F7F7F5"/>
+  <g font-family="Inter,Arial,sans-serif">
+    <text x="80" y="110" font-size="22" fill="#737373" letter-spacing="3">FONTES DISPERSAS</text>
+    <g font-size="24" fill="#1A1A1A">
+      <rect x="80" y="150" width="300" height="84" rx="22" fill="#fff" stroke="#E2E2DD"/><text x="112" y="200">Cronogramas e metas</text>
+      <rect x="80" y="258" width="300" height="84" rx="22" fill="#fff" stroke="#E2E2DD"/><text x="112" y="308">Execução orçamentária</text>
+      <rect x="80" y="366" width="300" height="84" rx="22" fill="#fff" stroke="#E2E2DD"/><text x="112" y="416">Execução física</text>
+      <rect x="80" y="474" width="300" height="84" rx="22" fill="#fff" stroke="#E2E2DD"/><text x="112" y="524">Riscos e pendências</text>
+      <rect x="80" y="582" width="300" height="84" rx="22" fill="#fff" stroke="#E2E2DD"/><text x="112" y="632">Órgãos executores</text>
+    </g>
+    <g stroke="#1A1A1A" stroke-width="2.5" fill="none" opacity=".35">
+      <path d="M380 192 C 470 192, 470 408, 520 408"/><path d="M380 300 C 460 300, 470 408, 520 408"/>
+      <path d="M380 408 L 520 408"/><path d="M380 516 C 460 516, 470 408, 520 408"/><path d="M380 624 C 470 624, 470 408, 520 408"/>
+    </g>
+    <rect x="520" y="250" width="300" height="316" rx="36" fill="#1A1A1A"/>
+    <text x="670" y="330" font-size="20" fill="#A3A3A3" text-anchor="middle" letter-spacing="3">ESTRUTURA DE</text>
+    <text x="670" y="358" font-size="20" fill="#A3A3A3" text-anchor="middle" letter-spacing="3">MONITORAMENTO</text>
+    <g font-size="22" fill="#F7F7F5" text-anchor="middle">
+      <text x="670" y="420">rotinas · ritos</text><text x="670" y="458">base única</text><text x="670" y="496">automação Python</text>
+    </g>
+    <g stroke="#4F46E5" stroke-width="3" fill="none">
+      <path d="M820 408 C 900 408, 900 230, 960 230"/><path d="M820 408 L 960 408"/><path d="M820 408 C 900 408, 900 586, 960 586"/>
+    </g>
+    <g font-size="24" fill="#312E81">
+      <rect x="960" y="188" width="180" height="84" rx="22" fill="#E0E7FF"/><text x="1050" y="238" text-anchor="middle">Painéis</text>
+      <rect x="960" y="366" width="180" height="84" rx="22" fill="#E0E7FF"/><text x="1050" y="416" text-anchor="middle">Relatórios</text>
+      <rect x="960" y="544" width="180" height="84" rx="22" fill="#E0E7FF"/><text x="1050" y="594" text-anchor="middle">Alertas</text>
+    </g>
+    <text x="80" y="790" font-size="40" fill="#1A1A1A" letter-spacing="-1">302 empreendimentos · R$ 280 bi · 11 pessoas</text>
+    <text x="80" y="836" font-size="22" fill="#737373">Diagrama ilustrativo, sem dados reais.</text>
+  </g>
+</svg>
